@@ -1,11 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter</title>
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <header class="header-principal">
+    <div class="contenedor-navegacion">
+      <div class="logo">Portal Harry Potter</div>
+      <nav class="menu">
+        <a href="#hero">Inicio</a>
+        <a href="#sombrero">Sombrero</a>
+        <a href="#">Casas</a>
+        <a href="#">Hechizos</a>
+        <a href="#">Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="seccion-hero">
+    <div class="contenido-hero">
+      <h1 class="titulo-principal">Bienvenidos a Hogwarts</h1>
+      <p class="subtitulo">La magia te espera, joven hechicero</p>
+      <p class="descripcion">
+        Explora las artes mágicas, descubre tu verdadera casa, domina los encantamientos más poderosos y llena tu formulario de matrícula.
+      </p>
+      <a href="#sombrero" class="boton-magico">Comenzar Selección</a>
+    </div>
+  </section>
+
+  <section id="sombrero" class="seccion-sombrero">
+    <h2 class="titulo-seccion">El Sombrero Seleccionador</h2>
+    <p class="instruccion">¿Cuál es tu mayor virtud? Elige una opción:</p>
     
-</body>
+    <input type="radio" name="virtud" id="virtud-valor" class="input-radio-oculto">
+    <input type="radio" name="virtud" id="virtud-ambicion" class="input-radio-oculto">
+    <input type="radio" name="virtud" id="virtud-intelecto" class="input-radio-oculto">
+    <input type="radio" name="virtud" id="virtud-lealtad" class="input-radio-oculto">
+
+    <div class="contenedor-botones">
+      <label for="virtud-valor" class="boton-opcion-label">El valor y la osadía</label>
+      <label for="virtud-ambicion" class="boton-opcion-label">La ambición y astucia</label>
+      <label for="virtud-intelecto" class="boton-opcion-label">El intelecto y curiosidad</label>
+      <label for="virtud-lealtad" class="boton-opcion-label">La lealtad y el trabajo</label>
+    </div>
+
+    <div class="resultado-caja">
+      <p class="resultado-mensaje gryffindor">¡GRYFFINDOR! Valor y osadía.</p>
+      <p class="resultado-mensaje slytherin">¡SLYTHERIN! Ambición y astucia.</p>
+      <p class="resultado-mensaje ravenclaw">¡RAVENCLAW! Intelecto y curiosidad.</p>
+      <p class="resultado-mensaje hufflepuff">¡HUFFLEPUFF! Lealtad y trabajo.</p>
+    </div>
+  </section>
+
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter</p>
+  </footer>
+
+  </body>
 </html>

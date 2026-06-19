@@ -1,0 +1,223 @@
+/* ==========================================================================
+   IMPORTACIÓN DE FUENTES (Google Fonts)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora&display=swap');
+
+/* ==========================================================================
+   AGRUPACIÓN DE COLORES Y FUENTES (Variables)
+   ========================================================================== */
+:root {
+  --fondo-oscuro: #0a0c10;
+  --fondo-tarjeta: #121620;
+  --dorado: #c39b34;
+  --texto-claro: #f5f1e6;
+  --texto-gris: #a0aab5;
+  --fuente-titulos: 'Cinzel', serif;
+  --fuente-cuerpo: 'Lora', serif;
+}
+
+/* Base de la página */
+body {
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+  font-family: var(--fuente-cuerpo);
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   ESTILOS DE LA CABECERA (Header)
+   ========================================================================== */
+.header-principal {
+  background-color: rgba(10, 12, 16, 0.95);
+  border-bottom: 2px solid var(--dorado);
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100; /* Asegura que esté sobre el fondo del hero */
+}
+
+.contenedor-navegacion {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.5rem;
+  color: var(--dorado);
+  letter-spacing: 2px;
+}
+
+.menu a {
+  color: var(--texto-claro);
+  text-decoration: none;
+  font-family: var(--fuente-titulos);
+  margin-left: 20px;
+}
+
+.menu a:hover {
+  color: var(--dorado);
+}
+
+/* ==========================================================================
+   ESTILOS DE LA BIENVENIDA (Hero / Primer Botón) - CON IMAGEN DE FONDO
+   ========================================================================== */
+.seccion-hero {
+  padding: 150px 20px; /* Un poco más de espacio */
+  text-align: center;
+  /* Imagen de fondo evocadora de Hogwarts (Castillo antiguo) */
+  background-image: 
+    linear-gradient(rgba(10, 12, 16, 0.7), rgba(10, 12, 16, 0.9)), /* Superposición oscura para legibilidad */
+    url('https://i.blogs.es/603a33/layer-14/1366_2000.webp?q=80&w=1600&auto=format&fit=crop'); 
+  background-size: cover; /* Cubre todo el fondo */
+  background-position: center; /* Centra la imagen */
+  background-attachment: fixed; /* Efecto Parallax simple */
+  position: relative; /* Para la superposición */
+}
+
+.contenido-hero {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative; /* Sobre la superposición */
+}
+
+.titulo-principal {
+  font-family: var(--fuente-titulos);
+  font-size: 3.5rem; /* Un poco más grande */
+  color: var(--dorado);
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Sombra para mayor contraste */
+}
+
+.subtitulo {
+  font-size: 1.4rem;
+  font-style: italic;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.descripcion {
+  color: var(--texto-claro); /* Texto más claro sobre fondo */
+  margin-bottom: 40px;
+}
+
+.boton-magico {
+  display: inline-block;
+  text-decoration: none;
+  background-color: transparent;
+  color: var(--dorado);
+  border: 2px solid var(--dorado);
+  padding: 12px 30px;
+  font-family: var(--fuente-titulos);
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.boton-magico:hover {
+  background-color: var(--dorado);
+  color: var(--fondo-oscuro);
+}
+
+/* ==========================================================================
+   ESTILOS DEL SOMBRERO (Segundo Botón) - INTERACCIÓN SIN SCRIPT
+   ========================================================================== */
+.seccion-sombrero {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(195, 155, 52, 0.3);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.titulo-seccion {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.instruccion {
+  color: var(--texto-gris);
+  margin-bottom: 30px;
+}
+
+/* Ocultar los inputs radio */
+.input-radio-oculto {
+  display: none;
+}
+
+.contenedor-botones {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Estilo para los botones (usando labels) */
+.boton-opcion-label {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--texto-gris);
+  color: var(--texto-claro);
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: var(--fuente-cuerpo);
+  font-size: 1rem;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.boton-opcion-label:hover {
+  border-color: var(--dorado);
+  color: var(--dorado);
+  background-color: rgba(195, 155, 52, 0.1);
+}
+
+/* Estilo para el botón seleccionado */
+.input-radio-oculto:checked + .boton-opcion-label {
+  border-color: var(--dorado);
+  color: var(--dorado);
+  background-color: rgba(195, 155, 52, 0.2);
+}
+
+/* Caja de texto donde aparecen los resultados */
+.resultado-caja {
+  margin-top: 30px;
+  padding: 15px;
+  border: 1px solid var(--dorado);
+  background-color: rgba(195, 155, 52, 0.1);
+  font-family: var(--fuente-titulos);
+  font-size: 1.2rem;
+  border-radius: 4px;
+}
+
+/* Ocultar todos los mensajes de resultado por defecto */
+.resultado-mensaje {
+  display: none;
+}
+
+/* Mostrar el mensaje correspondiente usando selectores CSS */
+#virtud-valor:checked ~ .resultado-caja .gryffindor,
+#virtud-ambicion:checked ~ .resultado-caja .slytherin,
+#virtud-intelecto:checked ~ .resultado-caja .ravenclaw,
+#virtud-lealtad:checked ~ .resultado-caja .hufflepuff {
+  display: block;
+}
+
+/* ==========================================================================
+   ESTILOS DEL PIE DE PÁGINA (Footer)
+   ========================================================================== */
+.pie-pagina {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(195, 155, 52, 0.2);
+  color: var(--texto-gris);
+  font-size: 0.9rem;
+}
