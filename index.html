@@ -1,65 +1,221 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portal Harry Potter</title>
-  
-  <link rel="stylesheet" href="style.css">
+  <title>Portal Harry Potter - Bienvenidos a Hogwarts</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- SwiperJS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
+  <!-- Cabecera de Navegación común -->
   <header class="header-principal">
     <div class="contenedor-navegacion">
-      <div class="logo">Portal Harry Potter</div>
+      <a href="index.html" class="logo"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
       <nav class="menu">
-        <a href="#hero">Inicio</a>
-        <a href="#sombrero">Sombrero</a>
-        <a href="#">Casas</a>
-        <a href="#">Hechizos</a>
-        <a href="#">Registro</a>
+        <a href="index.html" class="activo"><i class="fa-solid fa-house"></i>Inicio</a>
+        <a href="sombrero.html"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+        <a href="casas.html"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+        <a href="hechizos.html"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+        <a href="registro.html"><i class="fa-solid fa-pen-nib"></i>Registro</a>
       </nav>
     </div>
   </header>
 
-  <section id="hero" class="seccion-hero">
-    <div class="contenido-hero">
-      <h1 class="titulo-principal">Bienvenidos a Hogwarts</h1>
-      <p class="subtitulo">La magia te espera, joven hechicero</p>
-      <p class="descripcion">
-        Explora las artes mágicas, descubre tu verdadera casa, domina los encantamientos más poderosos y llena tu formulario de matrícula.
-      </p>
-      <a href="#sombrero" class="boton-magico">Comenzar Selección</a>
-    </div>
-  </section>
+  <!-- Contenido principal de la página de Inicio -->
+  <main class="main-inicio">
+    <!-- Sección Hero -->
+    <section class="seccion-hero">
+      <div class="contenido-hero">
+        <h1 class="titulo-principal">Bienvenidos a Hogwarts</h1>
+        <p class="subtitulo">La magia te espera, joven hechicero</p>
+        <p class="descripcion">
+          Explora el fascinante mundo de la magia y la hechicería. Descubre a qué casa perteneces, conoce los
+          encantamientos más poderosos y regístrate en el nuevo año escolar de Hogwarts.
+        </p>
 
-  <section id="sombrero" class="seccion-sombrero">
-    <h2 class="titulo-seccion">El Sombrero Seleccionador</h2>
-    <p class="instruccion">¿Cuál es tu mayor virtud? Elige una opción:</p>
-    
-    <input type="radio" name="virtud" id="virtud-valor" class="input-radio-oculto">
-    <input type="radio" name="virtud" id="virtud-ambicion" class="input-radio-oculto">
-    <input type="radio" name="virtud" id="virtud-intelecto" class="input-radio-oculto">
-    <input type="radio" name="virtud" id="virtud-lealtad" class="input-radio-oculto">
+        <!-- Sección de Personajes con SwiperJS -->
+        <div class="seccion-personajes">
+          <h2 class="titulo-personajes"><i class="fa-solid fa-wand-magic-sparkles"></i> Personajes Principales</h2>
+          <div class="swiper swiper-personajes">
+            <div class="swiper-wrapper">
+              
+              <!-- Slide 1: Harry Potter -->
+              <div class="swiper-slide">
+                <div class="tarjeta-personaje">
+                  <div class="contenedor-foto">
+                    <img src="img/c-harry-potter.webp" alt="Harry Potter">
+                  </div>
+                  <div class="info-personaje">
+                    <h3>Harry Potter</h3>
+                    <p>
+                      Se profetizó que Harry Potter sería la ruina de Lord Voldemort. Es conocido en el mundo mágico como 'El niño que sobrevivió' tras convertirse en el único superviviente de la maldición asesina cuando era solo un bebé. A los once años descubre que es un mago, ingresa a Hogwarts y emprende grandes aventuras junto a sus inseparables amigos Ron y Hermione.
+                    </p>
+                  </div>
+                </div>
+              </div>
 
-    <div class="contenedor-botones">
-      <label for="virtud-valor" class="boton-opcion-label">El valor y la osadía</label>
-      <label for="virtud-ambicion" class="boton-opcion-label">La ambición y astucia</label>
-      <label for="virtud-intelecto" class="boton-opcion-label">El intelecto y curiosidad</label>
-      <label for="virtud-lealtad" class="boton-opcion-label">La lealtad y el trabajo</label>
-    </div>
+              <!-- Slide 2: Hermione Granger -->
+              <div class="swiper-slide">
+                <div class="tarjeta-personaje">
+                  <div class="contenedor-foto">
+                    <img src="img/c-hermione-granger.webp" alt="Hermione Granger">
+                  </div>
+                  <div class="info-personaje">
+                    <h3>Hermione Granger</h3>
+                    <p>
+                      Hermione Granger es la inteligente mejor amiga de Harry y Ron. Nacida de muggles, destaca como una de las brujas más brillantes de su generación. Aunque es sumamente estudiosa y lógica, demuestra ser una verdadera Gryffindor al utilizar su valentía, lealtad y astucia para resolver problemas peligrosos en la lucha contra Lord Voldemort.
+                    </p>
+                  </div>
+                </div>
+              </div>
 
-    <div class="resultado-caja">
-      <p class="resultado-mensaje gryffindor">¡GRYFFINDOR! Valor y osadía.</p>
-      <p class="resultado-mensaje slytherin">¡SLYTHERIN! Ambición y astucia.</p>
-      <p class="resultado-mensaje ravenclaw">¡RAVENCLAW! Intelecto y curiosidad.</p>
-      <p class="resultado-mensaje hufflepuff">¡HUFFLEPUFF! Lealtad y trabajo.</p>
-    </div>
-  </section>
+              <!-- Slide 3: Ron Weasley -->
+              <div class="swiper-slide">
+                <div class="tarjeta-personaje">
+                  <div class="contenedor-foto">
+                    <img src="img/c-ron-weasley.webp" alt="Ron Weasley">
+                  </div>
+                  <div class="info-personaje">
+                    <h3>Ron Weasley</h3>
+                    <p>
+                      Ron Weasley es el leal mejor amigo de Harry y Hermione. Pelirrojo e impulsivo, es el sexto hermano de una numerosa y humilde familia mágica. Aunque suele lidiar con vivir bajo la sombra de la fama de Harry, su gran valentía, sentido del humor y desinterés lo convierten en una pieza fundamental para el éxito del trío en todas sus aventuras.
+                    </p>
+                  </div>
+                </div>
+              </div>
 
+              <!-- Slide 4: Albus Dumbledore -->
+              <div class="swiper-slide">
+                <div class="tarjeta-personaje">
+                  <div class="contenedor-foto">
+                    <img src="img/c-albus-dumbledore.webp" alt="Albus Dumbledore">
+                  </div>
+                  <div class="info-personaje">
+                    <h3>Albus Dumbledore</h3>
+                    <p>
+                      Albus Dumbledore es el sabio director de Hogwarts y fundador de la Orden del Fénix, creada para combatir a Lord Voldemort. Es considerado el mago más poderoso de su época y el único al que el Señor Tenebroso ha temido. Dumbledore actúa como mentor y figura de apoyo para Harry, guiándolo en su destino para restaurar la paz escolar y del mundo.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5: Lord Voldemort -->
+              <div class="swiper-slide">
+                <div class="tarjeta-personaje">
+                  <div class="contenedor-foto">
+                    <img src="img/c-lord-voldemort.webp" alt="Lord Voldemort">
+                  </div>
+                  <div class="info-personaje">
+                    <h3>Lord Voldemort / Tom Riddle</h3>
+                    <p>
+                      Nacido como Tom Riddle, Lord Voldemort es el mago oscuro más temible y poderoso de la historia. Líder de los Mortífagos, busca imponer la supremacía de la sangre pura y alcanzar la inmortalidad. Tras perder su cuerpo al intentar asesinar al bebé Harry Potter, dedica años a conspirar en las sombras para recuperar su poder y someter al mundo.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <!-- Controles de navegación y paginación -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+
+        <!--<a href="sombrero.html" class="boton-magico"><i class="fa-solid fa-hat-wizard"></i>Comenzar Selección</a>-->
+      </div>
+    </section>
+
+    <!-- Sección de Introducción con Tarjetas de Contenido -->
+    <section class="seccion-intro">
+      <h2>Explora el Portal de la Magia</h2>
+
+      <div class="grid-intro-cartas">
+
+        <!-- Tarjeta Sombrero -->
+        <article class="carta-intro">
+          <i class="fa-solid fa-hat-wizard icon-intro"></i>
+          <h3>Sombrero Seleccionador</h3>
+          <p>
+            ¿Virtud o astucia? ¿Lealtad o intelecto? Deja que el Sombrero Seleccionador analice tus virtudes y te asigne
+            a tu casa ideal en Hogwarts mediante nuestro test mágico interactivo.
+          </p>
+          <a href="sombrero.html" class="enlace-carta">Probar Test &rarr;</a>
+        </article>
+
+        <!-- Tarjeta Casas -->
+        <article class="carta-intro">
+          <i class="fa-solid fa-shield-halved icon-intro"></i>
+          <h3>Casas de Hogwarts</h3>
+          <p>
+            Gryffindor, Slytherin, Ravenclaw y Hufflepuff. Cada una posee una identidad, historia y valores únicos.
+            Conoce a los fundadores y las características distintivas de cada casa.
+          </p>
+          <a href="casas.html" class="enlace-carta">Ver las Casas &rarr;</a>
+        </article>
+
+        <!-- Tarjeta Hechizos -->
+        <article class="carta-intro">
+          <i class="fa-solid fa-wand-magic-sparkles icon-intro"></i>
+          <h3>Catálogo de Hechizos</h3>
+          <p>
+            Desde el encantamiento de levitación hasta el encantamiento Patronus. Explora nuestra biblioteca de hechizos
+            fundamentales con sus nombres, tipos, pronunciaciones y efectos prácticos.
+          </p>
+          <a href="hechizos.html" class="enlace-carta">Estudiar Hechizos &rarr;</a>
+        </article>
+
+        <!-- Tarjeta Registro -->
+        <article class="carta-intro">
+          <i class="fa-solid fa-pen-nib icon-intro"></i>
+          <h3>Matrícula Hogwarts</h3>
+          <p>
+            ¿Estás listo para iniciar tus estudios mágicos? Completa el formulario de inscripción oficial para recibir
+            tu carta de admisión e iniciar el proceso de matrícula escolar.
+          </p>
+          <a href="registro.html" class="enlace-carta">Regístrate Aquí &rarr;</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
   <footer class="pie-pagina">
-    <p>&copy; 2026 Portal Harry Potter</p>
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
   </footer>
 
-  </body>
+  <!-- SwiperJS JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <!-- Inicialización de Swiper -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const swiper = new Swiper('.swiper-personajes', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        autoplay: {
+          delay: 6000,
+          disableOnInteraction: true,
+        }
+      });
+    });
+  </script>
+</body>
+
 </html>

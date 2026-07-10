@@ -1,0 +1,885 @@
+/* ==========================================================================
+   IMPORTACIÓN DE FUENTES (Google Fonts)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ==========================================================================
+   AGRUPACIÓN DE COLORES Y FUENTES (Variables)
+   ========================================================================== */
+:root {
+  --fondo-oscuro: #0a0c10;
+  --fondo-tarjeta: #121620;
+  --dorado: #c39b34;
+  --dorado-brillante: #f3ca65;
+  --texto-claro: #f5f1e6;
+  --texto-gris: #a0aab5;
+  --fuente-titulos: 'Cinzel', serif;
+  --fuente-cuerpo: 'Lora', serif;
+  
+  /* Colores de las Casas de Hogwarts */
+  --gryffindor-color: #ae0001;
+  --gryffindor-dorado: #eeba30;
+  --slytherin-color: #2a623d;
+  --slytherin-plata: #aaaaaa;
+  --ravenclaw-color: #222f5b;
+  --ravenclaw-bronce: #946b2d;
+  --hufflepuff-color: #f0c75e;
+  --hufflepuff-negro: #372e29;
+}
+
+/* Base de la página */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+  font-family: var(--fuente-cuerpo);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Para empujar el footer hacia abajo si el contenido es corto */
+main {
+  flex: 1;
+}
+
+/* ==========================================================================
+   ESTILOS DE LA CABECERA (Header)
+   ========================================================================== */
+.header-principal {
+  background-color: rgba(10, 12, 16, 0.95);
+  border-bottom: 2px solid var(--dorado);
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100; /* Asegura que esté sobre el fondo del hero */
+  backdrop-filter: blur(10px);
+}
+
+.contenedor-navegacion {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.6rem;
+  color: var(--dorado);
+  letter-spacing: 2px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--texto-claro);
+  text-decoration: none;
+  font-family: var(--fuente-titulos);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+  color: var(--dorado);
+}
+
+/* Resaltado de la página activa */
+.menu a.activo {
+  color: var(--dorado-brillante);
+  border-bottom: 2px solid var(--dorado-brillante);
+}
+
+/* ==========================================================================
+   ESTILOS DE FONDOS POR PÁGINA (Imágenes Locales)
+   ========================================================================== */
+.main-inicio,
+.main-sombrero,
+.main-casas,
+.main-hechizos,
+.main-registro {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+.main-inicio {
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 12, 16, 0.3) 0%, rgba(10, 12, 16, 0.9) 70%, var(--fondo-oscuro) 100%),
+    url('../img/b-hogwarts.webp');
+}
+
+.main-sombrero {
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 80%, var(--fondo-oscuro) 100%),
+    url('../img/b-sombrero.jpg');
+}
+
+.main-casas {
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
+    url('../img/b-comedor.jpg');
+}
+
+.main-hechizos {
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
+    url('../img/b-hogsmeade.jpeg');
+}
+
+.main-registro {
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
+    url('../img/b-expreso.jpg');
+}
+
+/* ==========================================================================
+   ESTILOS DE LA BIENVENIDA (Hero / Primer Botón) - TRANSPARENTE
+   ========================================================================== */
+.seccion-hero {
+  padding: 140px 20px 40px;
+  text-align: center;
+  background: transparent;
+  position: relative;
+}
+
+.contenido-hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.titulo-principal {
+  font-family: var(--fuente-titulos);
+  font-size: 3.5rem;
+  color: var(--dorado);
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+.subtitulo {
+  font-size: 1.4rem;
+  font-style: italic;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+  color: var(--texto-claro);
+}
+
+.descripcion {
+  color: var(--texto-gris);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.boton-magico {
+  display: inline-block;
+  text-decoration: none;
+  background-color: transparent;
+  color: var(--dorado);
+  border: 2px solid var(--dorado);
+  padding: 12px 35px;
+  font-family: var(--fuente-titulos);
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.boton-magico:hover {
+  background-color: var(--dorado);
+  color: var(--fondo-oscuro);
+  box-shadow: 0 0 15px rgba(195, 155, 52, 0.4);
+}
+
+/* ==========================================================================
+   ESTILOS DE LA SECCIÓN DE INTRODUCCIÓN (Inicio)
+   ========================================================================== */
+.seccion-intro {
+  max-width: 1000px;
+  margin: 30px auto 60px;
+  padding: 0 20px;
+}
+
+.seccion-intro h2 {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.grid-intro-cartas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.carta-intro {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(195, 155, 52, 0.15);
+  border-radius: 8px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.carta-intro:hover {
+  transform: translateY(-5px);
+  border-color: rgba(195, 155, 52, 0.5);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.carta-intro h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado-brillante);
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.carta-intro p {
+  color: var(--texto-gris);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.carta-intro .enlace-carta {
+  color: var(--dorado);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.2s;
+  display: inline-block;
+}
+
+.carta-intro .enlace-carta:hover {
+  color: var(--texto-claro);
+}
+
+/* ==========================================================================
+   ESTILOS DEL SOMBRERO (Interactividad CSS)
+   ========================================================================== */
+.seccion-sombrero {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 50px 30px;
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(195, 155, 52, 0.25);
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-seccion {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2.2rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.instruccion {
+  color: var(--texto-gris);
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+/* Ocultar los inputs radio */
+.input-radio-oculto {
+  display: none;
+}
+
+.contenedor-botones {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+/* Estilo para los botones (usando labels) */
+.boton-opcion-label {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(160, 170, 181, 0.4);
+  color: var(--texto-claro);
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: var(--fuente-cuerpo);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.boton-opcion-label:hover {
+  border-color: var(--dorado);
+  color: var(--dorado);
+  background-color: rgba(195, 155, 52, 0.08);
+  transform: scale(1.03);
+}
+
+/* Estilo para el botón seleccionado */
+.input-radio-oculto:checked + .boton-opcion-label {
+  border-color: var(--dorado-brillante);
+  color: var(--dorado-brillante);
+  background-color: rgba(195, 155, 52, 0.18);
+  box-shadow: 0 0 10px rgba(195, 155, 52, 0.2);
+}
+
+/* Caja de texto donde aparecen los resultados */
+.resultado-caja {
+  margin-top: 40px;
+  padding: 25px;
+  border: 1px solid var(--dorado);
+  background-color: rgba(195, 155, 52, 0.05);
+  font-family: var(--fuente-titulos);
+  font-size: 1.4rem;
+  border-radius: 6px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mensaje inicial por defecto */
+.resultado-mensaje.inicial {
+  display: block;
+  color: var(--texto-gris);
+  font-family: var(--fuente-cuerpo);
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+/* Ocultar todos los mensajes de resultado por defecto */
+.resultado-mensaje {
+  display: none;
+  margin: 0;
+}
+
+/* Clases específicas para colorear los resultados */
+.resultado-mensaje.gryffindor { color: var(--gryffindor-dorado); text-shadow: 0 0 2px var(--gryffindor-color); }
+.resultado-mensaje.slytherin { color: #5bc37e; text-shadow: 0 0 2px var(--slytherin-color); }
+.resultado-mensaje.ravenclaw { color: #62a3f0; text-shadow: 0 0 2px var(--ravenclaw-color); }
+.resultado-mensaje.hufflepuff { color: var(--hufflepuff-color); text-shadow: 0 0 2px var(--hufflepuff-negro); }
+
+/* Mostrar el mensaje correspondiente usando selectores CSS y ocultar el inicial */
+#virtud-valor:checked ~ .resultado-caja .inicial,
+#virtud-ambicion:checked ~ .resultado-caja .inicial,
+#virtud-intelecto:checked ~ .resultado-caja .inicial,
+#virtud-lealtad:checked ~ .resultado-caja .inicial {
+  display: none;
+}
+
+#virtud-valor:checked ~ .resultado-caja .gryffindor,
+#virtud-ambicion:checked ~ .resultado-caja .slytherin,
+#virtud-intelecto:checked ~ .resultado-caja .ravenclaw,
+#virtud-lealtad:checked ~ .resultado-caja .hufflepuff {
+  display: block;
+}
+
+/* ==========================================================================
+   ESTILOS DE LA PÁGINA CASAS
+   ========================================================================== */
+.seccion-casas {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.grid-casas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.tarjeta-casa {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Bordes superiores coloridos para cada casa en hover */
+.tarjeta-casa::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  transition: all 0.3s ease;
+}
+
+.tarjeta-casa.gryffindor::before { background-color: var(--gryffindor-color); }
+.tarjeta-casa.slytherin::before { background-color: var(--slytherin-color); }
+.tarjeta-casa.ravenclaw::before { background-color: var(--ravenclaw-color); }
+.tarjeta-casa.hufflepuff::before { background-color: var(--hufflepuff-color); }
+
+.tarjeta-casa:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.tarjeta-casa.gryffindor:hover { border-color: rgba(174, 0, 1, 0.4); }
+.tarjeta-casa.slytherin:hover { border-color: rgba(42, 98, 61, 0.4); }
+.tarjeta-casa.ravenclaw:hover { border-color: rgba(34, 47, 91, 0.4); }
+.tarjeta-casa.hufflepuff:hover { border-color: rgba(240, 199, 94, 0.4); }
+
+.escudo-icono {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.nombre-casa {
+  font-family: var(--fuente-titulos);
+  font-size: 1.6rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.tarjeta-casa.gryffindor .nombre-casa { color: var(--gryffindor-dorado); }
+.tarjeta-casa.slytherin .nombre-casa { color: #5bc37e; }
+.tarjeta-casa.ravenclaw .nombre-casa { color: #62a3f0; }
+.tarjeta-casa.hufflepuff .nombre-casa { color: var(--hufflepuff-color); }
+
+.lema-casa {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--texto-gris);
+  margin-bottom: 20px;
+}
+
+.atributos-casa {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tag-atributo {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--texto-claro);
+}
+
+.descripcion-casa {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--texto-gris);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   ESTILOS DE LA PÁGINA HECHIZOS
+   ========================================================================== */
+.seccion-hechizos {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.contenedor-tabla {
+  width: 100%;
+  overflow-x: auto; /* Permite desplazamiento horizontal en móviles */
+  margin-top: 40px;
+  border: 1px solid rgba(195, 155, 52, 0.2);
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.tabla-hechizos {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--fondo-tarjeta);
+  text-align: left;
+  min-width: 600px; /* Evita que la tabla se comprima demasiado */
+}
+
+.tabla-hechizos th {
+  background-color: rgba(195, 155, 52, 0.08);
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 1rem;
+  padding: 18px 20px;
+  border-bottom: 2px solid var(--dorado);
+  letter-spacing: 1px;
+}
+
+.tabla-hechizos td {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(160, 170, 181, 0.15);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--texto-claro);
+}
+
+.tabla-hechizos tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-hechizos tr:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.nombre-hechizo {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado-brillante);
+  font-weight: bold;
+}
+
+.tipo-hechizo {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--texto-gris);
+}
+
+.pronunciacion {
+  font-style: italic;
+  color: var(--texto-gris);
+}
+
+/* ==========================================================================
+   ESTILOS DE LA PÁGINA REGISTRO (Formulario)
+   ========================================================================== */
+.seccion-registro {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(195, 155, 52, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.formulario-registro {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grupo-campo label {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.input-magico {
+  background-color: rgba(10, 12, 16, 0.7);
+  border: 1px solid rgba(160, 170, 181, 0.3);
+  color: var(--texto-claro);
+  padding: 12px 15px;
+  border-radius: 4px;
+  font-family: var(--fuente-cuerpo);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.input-magico:focus {
+  border-color: var(--dorado-brillante);
+  outline: none;
+  box-shadow: 0 0 8px rgba(195, 155, 52, 0.2);
+}
+
+/* Estilo para los campos de opciones (select, checkboxes) */
+select.input-magico {
+  cursor: pointer;
+}
+
+select.input-magico option {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-claro);
+}
+
+/* Radio buttons y Checkboxes adaptados */
+.contenedor-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.opcion-radio, .opcion-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.opcion-radio input, .opcion-checkbox input {
+  cursor: pointer;
+  accent-color: var(--dorado); /* Colorea el control nativo en navegadores modernos */
+  width: 16px;
+  height: 16px;
+}
+
+.opcion-checkbox {
+  margin-top: 10px;
+}
+
+/* Botón de envío del formulario */
+.seccion-registro .boton-enviar {
+  margin-top: 15px;
+  background-color: var(--dorado);
+  color: var(--fondo-oscuro);
+  font-family: var(--fuente-titulos);
+  font-weight: bold;
+  border: 2px solid var(--dorado);
+  padding: 14px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.seccion-registro .boton-enviar:hover {
+  background-color: transparent;
+  color: var(--dorado-brillante);
+  border-color: var(--dorado-brillante);
+  box-shadow: 0 0 15px rgba(195, 155, 52, 0.3);
+}
+
+/* ==========================================================================
+   ESTILOS DEL PIE DE PÁGINA (Footer)
+   ========================================================================== */
+.pie-pagina {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(195, 155, 52, 0.2);
+  color: var(--texto-gris);
+  font-size: 0.9rem;
+  margin-top: auto; /* Empuja el footer si el main no es muy largo */
+}
+
+.pie-pagina p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   ESTILOS DE ICONOS (Font Awesome)
+   ========================================================================== */
+.menu a i,
+.boton-magico i,
+.boton-enviar i {
+  margin-right: 8px;
+}
+
+.grupo-campo label i,
+.tag-atributo i,
+.tabla-hechizos th i {
+  margin-right: 6px;
+}
+
+.carta-intro i.icon-intro {
+  font-size: 2.2rem;
+  color: var(--dorado-brillante);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.logo i {
+  margin-right: 10px;
+  color: var(--dorado-brillante);
+}
+
+/* ==========================================================================
+   ESTILOS DE PERSONAJES (SwiperJS)
+   ========================================================================== */
+.seccion-personajes {
+  margin: 50px auto 20px;
+  padding: 40px 20px;
+  background-color: rgba(18, 22, 32, 0.7);
+  border: 1px solid rgba(195, 155, 52, 0.25);
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  max-width: 950px;
+}
+
+.titulo-personajes {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2.2rem;
+  margin-top: 0;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  letter-spacing: 1px;
+}
+
+.swiper-personajes {
+  width: 100%;
+  max-width: 850px;
+  padding-bottom: 50px; /* Espacio para la paginación */
+}
+
+.tarjeta-personaje {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 40px; /* Padding extra para no chocar con flechas */
+}
+
+.contenedor-foto {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--dorado);
+  box-shadow: 0 0 20px rgba(195, 155, 52, 0.4);
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+}
+
+.contenedor-foto:hover {
+  transform: scale(1.05);
+}
+
+.contenedor-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-personaje h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado-brillante);
+  font-size: 1.6rem;
+  margin-top: 0;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.info-personaje p {
+  color: var(--texto-gris);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Personalización de los controles de Swiper para encajar en el tema dorado */
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--dorado) !important;
+  transition: color 0.3s ease;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 24px !important; /* Flechas más pequeñas y sutiles */
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: var(--dorado-brillante) !important;
+}
+
+.swiper-pagination-bullet {
+  background: var(--texto-gris) !important;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--dorado) !important;
+  opacity: 1;
+}
+
+/* ==========================================================================
+   DISEÑO ADAPTATIVO (Media Queries)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .header-principal {
+    padding: 15px;
+  }
+  
+  .contenedor-navegacion {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .menu {
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .menu a {
+    font-size: 0.85rem;
+  }
+  
+  .titulo-principal {
+    font-size: 2.5rem;
+  }
+  
+  .seccion-hero {
+    padding: 100px 20px;
+  }
+  
+  .seccion-intro h2, .titulo-seccion {
+    font-size: 1.8rem;
+  }
+  
+  .seccion-sombrero, .seccion-registro {
+    margin: 40px 15px;
+    padding: 30px 20px;
+  }
+  
+  .contenedor-botones {
+    gap: 10px;
+  }
+  
+  .boton-opcion-label {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+}

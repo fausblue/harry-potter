@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter - Catálogo de Hechizos</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera de Navegación común -->
+  <header class="header-principal">
+    <div class="contenedor-navegacion">
+      <a href="index.html" class="logo"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
+      <nav class="menu">
+        <a href="index.html"><i class="fa-solid fa-house"></i>Inicio</a>
+        <a href="sombrero.html"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+        <a href="casas.html"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+        <a href="hechizos.html" class="activo"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+        <a href="registro.html"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido del Catálogo de Hechizos -->
+  <main class="main-hechizos">
+    <section class="seccion-hechizos">
+      <h1 class="titulo-seccion" style="text-align: center;"><i class="fa-solid fa-scroll"></i> Biblioteca de Hechizos</h1>
+      <p class="instruccion" style="text-align: center; max-width: 700px; margin: 0 auto 30px;">
+        Un catálogo elemental de los encantamientos, maldiciones y hechizos de defensa fundamentales que todo estudiante de primer año en Hogwarts debe dominar y practicar constantemente.
+      </p>
+
+      <!-- Contenedor responsivo para la tabla de hechizos -->
+      <div class="contenedor-tabla">
+        <table class="tabla-hechizos">
+          <thead>
+            <tr>
+              <th><i class="fa-solid fa-wand-magic-sparkles"></i> Hechizo</th>
+              <th><i class="fa-solid fa-comment-dots"></i> Pronunciación</th>
+              <th><i class="fa-solid fa-tag"></i> Tipo</th>
+              <th><i class="fa-solid fa-circle-info"></i> Efecto / Descripción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-bolt"></i> Expecto Patronum</span></td>
+              <td><span class="pronunciacion">ek-SPEK-toh pah-TROH-num</span></td>
+              <td><span class="tipo-hechizo">Defensa / Encantamiento</span></td>
+              <td>Invoca un guardián de fuerza espiritual (un Patronus) en forma de animal para repeler dementores y otras fuerzas oscuras.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-wand-magic"></i> Wingardium Leviosa</span></td>
+              <td><span class="pronunciacion">win-GAR-dee-um lev-ee-OH-sah</span></td>
+              <td><span class="tipo-hechizo">Encantamiento</span></td>
+              <td>Permite hacer levitar y mover objetos en el aire mediante movimientos precisos de la varita y la pronunciación correcta.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-hand-fist"></i> Expelliarmus</span></td>
+              <td><span class="pronunciacion">ex-pel-ee-AR-mus</span></td>
+              <td><span class="tipo-hechizo">Desarme / Defensa</span></td>
+              <td>Desarma de forma inmediata a un oponente, haciendo que su varita o cualquier arma que posea sea expulsada de su mano.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-key"></i> Alohomora</span></td>
+              <td><span class="pronunciacion">ah-LOH-ho-MOHR-ah</span></td>
+              <td><span class="tipo-hechizo">Apertura</span></td>
+              <td>Desbloquea y abre cerraduras mecánicas, puertas y portones cerrados con llave ordinaria que no posean encantamientos complejos.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-lightbulb"></i> Lumos</span></td>
+              <td><span class="pronunciacion">LOO-mos</span></td>
+              <td><span class="tipo-hechizo">Encantamiento</span></td>
+              <td>Produce un haz de luz brillante en la punta de la varita del mago, funcionando como linterna mágica en la oscuridad.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-moon"></i> Nox</span></td>
+              <td><span class="pronunciacion">Noks</span></td>
+              <td><span class="tipo-hechizo">Encantamiento</span></td>
+              <td>Extingue la luz generada por el encantamiento Lumos de forma inmediata, devolviendo la punta de la varita a su estado normal.</td>
+            </tr>
+            <tr>
+              <td><span class="nombre-hechizo"><i class="fa-solid fa-shield"></i> Protego</span></td>
+              <td><span class="pronunciacion">pro-TAY-goh</span></td>
+              <td><span class="tipo-hechizo">Escudo / Defensa</span></td>
+              <td>Crea un escudo mágico invisible temporal que desvía encantamientos de menor fuerza, maldiciones sencillas y proyectiles físicos.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
+  </footer>
+
+</body>
+</html>

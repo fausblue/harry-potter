@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter - Matrícula Hogwarts</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera de Navegación común -->
+  <header class="header-principal">
+    <div class="contenedor-navegacion">
+      <a href="index.html" class="logo"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
+      <nav class="menu">
+        <a href="index.html"><i class="fa-solid fa-house"></i>Inicio</a>
+        <a href="sombrero.html"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+        <a href="casas.html"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+        <a href="hechizos.html"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+        <a href="registro.html" class="activo"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Formulario de Registro / Matrícula Hogwarts -->
+  <main class="main-registro">
+    <section class="seccion-registro">
+      <h1 class="titulo-seccion" style="text-align: center;"><i class="fa-solid fa-pen-nib"></i> Matrícula en Hogwarts</h1>
+      <p class="instruccion" style="text-align: center;">
+        Completa este formulario de inscripción oficial del Ministerio de Magia para solicitar tu ingreso al colegio de Hogwarts y recibir tu carta de admisión.
+      </p>
+
+      <form action="#" method="POST" class="formulario-registro" onsubmit="alert('¡Tu inscripción ha sido enviada con éxito por lechuza! Pronto recibirás noticias en tu ventana.'); return false;">
+        
+        <!-- Nombre Completo -->
+        <div class="grupo-campo">
+          <label for="nombre"><i class="fa-solid fa-user"></i> Nombre Completo del Mago / Bruja</label>
+          <input type="text" id="nombre" name="nombre" class="input-magico" placeholder="Ej. Harry James Potter" required>
+        </div>
+
+        <!-- Correo Electrónico (Muggle o Mágico) -->
+        <div class="grupo-campo">
+          <label for="email"><i class="fa-solid fa-envelope"></i> Correo Electrónico (Contacto)</label>
+          <input type="email" id="email" name="email" class="input-magico" placeholder="Ej. hpotter@hogwarts.edu.pe" required>
+        </div>
+
+        <!-- Casa Preferida -->
+        <div class="grupo-campo">
+          <label for="casa-preferencia"><i class="fa-solid fa-shield-halved"></i> Casa de Hogwarts de Preferencia</label>
+          <select id="casa-preferencia" name="casa_preferencia" class="input-magico" required>
+            <option value="" disabled selected>-- Elige una casa --</option>
+            <option value="gryffindor">Gryffindor</option>
+            <option value="slytherin">Slytherin</option>
+            <option value="ravenclaw">Ravenclaw</option>
+            <option value="hufflepuff">Hufflepuff</option>
+            <option value="ninguna">Sin preferencia / Que decida el sombrero</option>
+          </select>
+        </div>
+
+        <!-- Materia de Interés -->
+        <div class="grupo-campo">
+          <label><i class="fa-solid fa-book-open"></i> Materia Mágica de Mayor Interés</label>
+          <div class="contenedor-radios">
+            <label class="opcion-radio">
+              <input type="radio" name="materia" value="dcao" required>
+              Defensa Contra las Artes Oscuras
+            </label>
+            <label class="opcion-radio">
+              <input type="radio" name="materia" value="pociones">
+              Pociones
+            </label>
+            <label class="opcion-radio">
+              <input type="radio" name="materia" value="encantamientos">
+              Encantamientos
+            </label>
+            <label class="opcion-radio">
+              <input type="radio" name="materia" value="herbologia">
+              Herbología
+            </label>
+          </div>
+        </div>
+
+        <!-- Boletín por Lechuza -->
+        <div class="grupo-campo">
+          <label class="opcion-checkbox">
+            <input type="checkbox" name="boletin" value="lechuza" checked>
+            <i class="fa-solid fa-feather-pointed"></i> Deseo recibir correspondencia mensual y novedades del colegio vía Lechuza.
+          </label>
+        </div>
+
+        <!-- Botón de Envío -->
+        <button type="submit" class="boton-enviar"><i class="fa-solid fa-paper-plane"></i> Enviar Matrícula por Lechuza</button>
+
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
+  </footer>
+
+</body>
+</html>
