@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter - El Sombrero Seleccionador</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS (Animate On Scroll) CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera de Navegación con Bootstrap Navbar Responsive -->
+  <header class="header-principal sticky-top navbar navbar-expand-lg navbar-dark p-0">
+    <div class="container py-2">
+      <a href="../index.html" class="navbar-brand logo me-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <nav class="navbar-nav ms-auto menu gap-2">
+          <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i>Inicio</a>
+          <a href="sombrero.html" class="nav-link activo"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+          <a href="casas.html" class="nav-link"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+          <a href="hechizos.html" class="nav-link"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+          <a href="registro.html" class="nav-link"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido de la selección del Sombrero Seleccionador -->
+  <main class="main-sombrero">
+    <!-- Sección de Historia del Sombrero Seleccionador -->
+    <section class="seccion-historia container py-5" data-aos="fade-up">
+      <div class="card card-historia shadow-lg">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-5 p-3 text-center">
+            <img src="../img/fondos/b-sombrero.jpg" alt="El Sombrero Seleccionador" class="img-fluid rounded img-historia">
+          </div>
+          <div class="col-md-7 p-4">
+            <h2 class="titulo-historia mb-3">
+              <i class="fa-solid fa-book-journal-whills me-2"></i> Historia del Sombrero Seleccionador
+            </h2>
+            <p class="texto-historia mb-3">
+              El <strong style="color: var(--texto-claro)">Sombrero Seleccionador</strong> tiene la misión de determinar a cuál de las cuatro casas (Gryffindor, Hufflepuff, Ravenclaw o Slytherin) debe pertenecer un nuevo estudiante al entrar en Hogwarts. Tiene más de diez siglos de antigüedad (perteneció a Godric Gryffindor), y un aspecto algo sucio, con muchos remiendos.
+            </p>
+            <p class="texto-historia mb-3">
+              La Ceremonia de Selección se celebra al inicio del banquete de comienzo de año, en el Gran Comedor de Hogwarts. Antes de la selección, el sombrero, que tiene una rasgadura similar a una boca ancha, canta una canción que él mismo compone y que siempre suele hablar sobre lo mismo: que las casas deben estar unidas aunque sean diferentes.
+            </p>
+            <p class="texto-historia mb-0">
+              A continuación del canto, los alumnos de primer año van pasando alfabéticamente y se les coloca el sombrero en la cabeza. Tras unos momentos de deliberación, en los que puede también leer el pensamiento del alumno, anuncia su elección.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Test Dinámico del Sombrero -->
+    <section class="seccion-sombrero container py-5" data-aos="zoom-in" data-aos-duration="800">
+      <div class="text-center mb-4">
+        <h1 class="titulo-seccion" data-aos="fade-down"><i class="fa-solid fa-hat-wizard"></i> El Test del Sombrero Seleccionador</h1>
+        <p class="instruccion mx-auto mb-4" style="max-width: 650px;" data-aos="fade-up">
+          El Sombrero Seleccionador leerá tus pensamientos. Responde sinceramente a estas tres preguntas para descubrir a cuál de las cuatro casas perteneces:
+        </p>
+      </div>
+
+      <!-- Formulario interactivo del Quiz -->
+      <div id="quiz-container" class="quiz-box mx-auto" style="max-width: 750px;">
+        
+        <!-- Pregunta 1 -->
+        <div class="pregunta-card mb-4 p-4" data-aos="fade-up">
+          <h3 class="pregunta-titulo"><i class="fa-solid fa-feather-pointed me-2"></i> 1. ¿Qué cualidad o virtud valoras más en ti mismo?</h3>
+          <div class="opciones-grid mt-3">
+            <label class="opcion-quiz">
+              <input type="radio" name="p1" value="gryffindor" required>
+              <span class="opcion-texto"><i class="fa-solid fa-fire text-danger me-2"></i> El valor, el coraje y la osadía</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p1" value="slytherin">
+              <span class="opcion-texto"><i class="fa-solid fa-gem text-success me-2"></i> La astucia, la ambición y la determinación</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p1" value="ravenclaw">
+              <span class="opcion-texto"><i class="fa-solid fa-book-open text-primary me-2"></i> La sabiduría, la creatividad y el intelecto</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p1" value="hufflepuff">
+              <span class="opcion-texto"><i class="fa-solid fa-handshake text-warning me-2"></i> La lealtad, la paciencia y el trabajo duro</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="pregunta-card mb-4 p-4" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="pregunta-titulo"><i class="fa-solid fa-compass me-2"></i> 2. Frente a un peligro imprevisto en el Bosque Prohibido, tú...</h3>
+          <div class="opciones-grid mt-3">
+            <label class="opcion-quiz">
+              <input type="radio" name="p2" value="gryffindor" required>
+              <span class="opcion-texto"><i class="fa-solid fa-wand-magic-sparkles me-2"></i> Te mantienes firme y enfrentas la amenaza con tu varita</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p2" value="slytherin">
+              <span class="opcion-texto"><i class="fa-solid fa-eye me-2"></i> Buscas estratégicamente la ventaja o una salida favorable</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p2" value="ravenclaw">
+              <span class="opcion-texto"><i class="fa-solid fa-brain me-2"></i> Analizas el entorno para descubrir el punto débil de la amenaza</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p2" value="hufflepuff">
+              <span class="opcion-texto"><i class="fa-solid fa-shield-heart me-2"></i> Te aseguras de que todos tus compañeros estén unidos y a salvo</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="pregunta-card mb-4 p-4" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="pregunta-titulo"><i class="fa-solid fa-ring me-2"></i> 3. ¿Qué reliquia de los fundadores desearías poseer?</h3>
+          <div class="opciones-grid mt-3">
+            <label class="opcion-quiz">
+              <input type="radio" name="p3" value="gryffindor" required>
+              <span class="opcion-texto"><i class="fa-solid fa-khanda me-2"></i> La Espada de Godric Gryffindor</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p3" value="slytherin">
+              <span class="opcion-texto"><i class="fa-solid fa-crown me-2"></i> El Guardapelo de Salazar Slytherin</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p3" value="ravenclaw">
+              <span class="opcion-texto"><i class="fa-solid fa-graduation-cap me-2"></i> La Diadema de Rowena Ravenclaw</span>
+            </label>
+            <label class="opcion-quiz">
+              <input type="radio" name="p3" value="hufflepuff">
+              <span class="opcion-texto"><i class="fa-solid fa-trophy me-2"></i> La Copa de Helga Hufflepuff</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button id="btn-calcular" type="button" class="btn btn-warning btn-lg px-5 py-3 fw-bold text-uppercase shadow">
+            <i class="fa-solid fa-hat-wizard me-2"></i> Descubrir mi Casa
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Contenedor del Resultado Dinámico (Oculto inicialmente) -->
+      <div id="resultado-container" class="resultado-casa-card mx-auto mt-4 text-center d-none" style="max-width: 750px;">
+        <div id="deliberacion-anim" class="p-5 d-none">
+          <i class="fa-solid fa-spinner fa-spin fa-3x text-warning mb-3"></i>
+          <p class="fst-italic text-warning fs-4">"¡Hmm, difícil elección... Veo gran mente... y un valor inquebrantable..."</p>
+        </div>
+        <div id="casa-revelada" class="casa-resultado-box p-4 rounded shadow d-none">
+          <div id="casa-badge" class="badge-escudo mb-3 display-1">🦁</div>
+          <h2 id="casa-titulo" class="nombre-casa-resultado display-4 fw-bold">¡GRYFFINDOR!</h2>
+          <p id="casa-lema" class="lema-resultado fst-italic fs-5 text-muted mb-3">"Donde habitan los valientes de corazón"</p>
+          <p id="casa-descripcion" class="desc-resultado fs-6 lead text-light">
+            Tus respuestas reflejan un coraje inquebrantable, honor y osadía. El Sombrero Seleccionador te ha asignado con orgullo a la casa de la valentía.
+          </p>
+          <div id="casa-atributos" class="d-flex justify-content-center gap-2 flex-wrap my-3">
+            <!-- Badges dinamicos -->
+          </div>
+          <button id="btn-reiniciar" type="button" class="btn btn-outline-warning mt-3 px-4">
+            <i class="fa-solid fa-rotate-right me-2"></i> Realizar el Test de Nuevo
+          </button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS (Animate On Scroll) JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+
+      // Lógica interactiva del Quiz del Sombrero Seleccionador
+      const btnCalcular = document.getElementById('btn-calcular');
+      const btnReiniciar = document.getElementById('btn-reiniciar');
+      const quizContainer = document.getElementById('quiz-container');
+      const resultadoContainer = document.getElementById('resultado-container');
+      const deliberacionAnim = document.getElementById('deliberacion-anim');
+      const casaRevelada = document.getElementById('casa-revelada');
+
+      const casasData = {
+        gryffindor: {
+          titulo: '¡GRYFFINDOR!',
+          lema: '"Donde habitan los valientes de corazón"',
+          badge: '🦁',
+          desc: 'Tus respuestas reflejan un coraje inquebrantable, honor y osadía. El Sombrero Seleccionador te ha asignado con orgullo a la casa de la valentía.',
+          atributos: ['<span class="tag-atributo"><i class="fa-solid fa-fire"></i> Valor</span>', '<span class="tag-atributo"><i class="fa-solid fa-shield-heart"></i> Coraje</span>', '<span class="tag-atributo"><i class="fa-solid fa-bolt"></i> Osadía</span>'],
+          clase: 'gryffindor'
+        },
+        slytherin: {
+          titulo: '¡SLYTHERIN!',
+          lema: '"La astucia y la ambición guían a la grandeza"',
+          badge: '🐍',
+          desc: 'Destacas por tu gran inteligencia pragmática, astucia y ambición para alcanzar el éxito en tus metas. Slytherin impulsará tu camino a la grandeza.',
+          atributos: ['<span class="tag-atributo"><i class="fa-solid fa-eye"></i> Astucia</span>', '<span class="tag-atributo"><i class="fa-solid fa-gem"></i> Ambición</span>', '<span class="tag-atributo"><i class="fa-solid fa-crown"></i> Liderazgo</span>'],
+          clase: 'slytherin'
+        },
+        ravenclaw: {
+          titulo: '¡RAVENCLAW!',
+          lema: '"Una mente sin límites es el mayor tesoro"',
+          badge: '🦅',
+          desc: 'Posees una mente brillante, curiosa y abierta al conocimiento. Tu intelecto y sabiduría te hacen un digno heredero de Rowena Ravenclaw.',
+          atributos: ['<span class="tag-atributo"><i class="fa-solid fa-brain"></i> Intelecto</span>', '<span class="tag-atributo"><i class="fa-solid fa-magnifying-glass"></i> Curiosidad</span>', '<span class="tag-atributo"><i class="fa-solid fa-book-open"></i> Sabiduría</span>'],
+          clase: 'ravenclaw'
+        },
+        hufflepuff: {
+          titulo: '¡HUFFLEPUFF!',
+          lema: '"Lealtad, paciencia y trabajo constante ante todo"',
+          badge: '🦡',
+          desc: 'Tu lealtad inquebrantable, amabilidad y dedicación al trabajo justo son tus mayores fortalezas. Perteneces a la noble casa de Hufflepuff.',
+          atributos: ['<span class="tag-atributo"><i class="fa-solid fa-handshake"></i> Lealtad</span>', '<span class="tag-atributo"><i class="fa-solid fa-hammer"></i> Esfuerzo</span>', '<span class="tag-atributo"><i class="fa-solid fa-hourglass-half"></i> Paciencia</span>'],
+          clase: 'hufflepuff'
+        }
+      };
+
+      if (btnCalcular) {
+        btnCalcular.addEventListener('click', function () {
+          const p1 = document.querySelector('input[name="p1"]:checked');
+          const p2 = document.querySelector('input[name="p2"]:checked');
+          const p3 = document.querySelector('input[name="p3"]:checked');
+
+          if (!p1 || !p2 || !p3) {
+            alert('¡Por favor responde a las 3 preguntas antes de solicitar la decisión del Sombrero!');
+            return;
+          }
+
+          // Conteo de votos por casa
+          const puntos = { gryffindor: 0, slytherin: 0, ravenclaw: 0, hufflepuff: 0 };
+          puntos[p1.value]++;
+          puntos[p2.value]++;
+          puntos[p3.value]++;
+
+          let ganadora = 'gryffindor';
+          let maxPuntos = -1;
+          for (const casa in puntos) {
+            if (puntos[casa] > maxPuntos) {
+              maxPuntos = puntos[casa];
+              ganadora = casa;
+            }
+          }
+
+          // Animación de deliberación
+          quizContainer.classList.add('d-none');
+          resultadoContainer.classList.remove('d-none');
+          deliberacionAnim.classList.remove('d-none');
+          casaRevelada.classList.add('d-none');
+
+          setTimeout(function () {
+            deliberacionAnim.classList.add('d-none');
+            casaRevelada.classList.remove('d-none');
+
+            const data = casasData[ganadora];
+            document.getElementById('casa-badge').textContent = data.badge;
+            document.getElementById('casa-titulo').textContent = data.titulo;
+            document.getElementById('casa-lema').textContent = data.lema;
+            document.getElementById('casa-descripcion').textContent = data.desc;
+            document.getElementById('casa-atributos').innerHTML = data.atributos.join('');
+
+            casaRevelada.className = 'casa-resultado-box p-4 border rounded tarjeta-casa ' + data.clase;
+          }, 1500);
+        });
+      }
+
+      if (btnReiniciar) {
+        btnReiniciar.addEventListener('click', function () {
+          resultadoContainer.classList.add('d-none');
+          quizContainer.classList.remove('d-none');
+          document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+        });
+      }
+    });
+  </script>
+  <!-- Script de Magia (Cursor y Chispas) -->
+  <script src="../js/magic.js"></script>
+</body>
+</html>

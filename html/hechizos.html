@@ -4,37 +4,46 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portal Harry Potter - Catálogo de Hechizos</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Font Awesome CDN -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <!-- AOS (Animate On Scroll) CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-  <!-- Cabecera de Navegación común -->
-  <header class="header-principal">
-    <div class="contenedor-navegacion">
-      <a href="index.html" class="logo"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
-      <nav class="menu">
-        <a href="index.html"><i class="fa-solid fa-house"></i>Inicio</a>
-        <a href="sombrero.html"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
-        <a href="casas.html"><i class="fa-solid fa-shield-halved"></i>Casas</a>
-        <a href="hechizos.html" class="activo"><i class="fa-solid fa-scroll"></i>Hechizos</a>
-        <a href="registro.html"><i class="fa-solid fa-pen-nib"></i>Registro</a>
-      </nav>
+  <!-- Cabecera de Navegación con Bootstrap Navbar Responsive -->
+  <header class="header-principal sticky-top navbar navbar-expand-lg navbar-dark p-0">
+    <div class="container py-2">
+      <a href="../index.html" class="navbar-brand logo me-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <nav class="navbar-nav ms-auto menu gap-2">
+          <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i>Inicio</a>
+          <a href="sombrero.html" class="nav-link"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+          <a href="casas.html" class="nav-link"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+          <a href="hechizos.html" class="nav-link activo"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+          <a href="registro.html" class="nav-link"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <!-- Contenido del Catálogo de Hechizos -->
   <main class="main-hechizos">
-    <section class="seccion-hechizos">
-      <h1 class="titulo-seccion" style="text-align: center;"><i class="fa-solid fa-scroll"></i> Biblioteca de Hechizos</h1>
-      <p class="instruccion" style="text-align: center; max-width: 700px; margin: 0 auto 30px;">
+    <section class="seccion-hechizos container py-5">
+      <h1 class="titulo-seccion text-center" data-aos="fade-down"><i class="fa-solid fa-scroll"></i> Biblioteca de Hechizos</h1>
+      <p class="instruccion text-center mx-auto mb-4" style="max-width: 700px;" data-aos="fade-up">
         Un catálogo elemental de los encantamientos, maldiciones y hechizos de defensa fundamentales que todo estudiante de primer año en Hogwarts debe dominar y practicar constantemente.
       </p>
 
-      <!-- Contenedor responsivo para la tabla de hechizos -->
-      <div class="contenedor-tabla">
-        <table class="tabla-hechizos">
+      <!-- Contenedor responsivo de Bootstrap para la tabla de hechizos con animación AOS -->
+      <div class="contenedor-tabla table-responsive" data-aos="fade-up" data-aos-delay="200">
+        <table class="table table-dark table-hover align-middle tabla-hechizos mb-0">
           <thead>
             <tr>
               <th><i class="fa-solid fa-wand-magic-sparkles"></i> Hechizo</th>
@@ -97,5 +106,19 @@
     <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
   </footer>
 
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS (Animate On Scroll) JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+    });
+  </script>
+  <!-- Script de Magia (Cursor y Chispas) -->
+  <script src="../js/magic.js"></script>
 </body>
 </html>

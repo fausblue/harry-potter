@@ -4,26 +4,75 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
 
 /* ==========================================================================
-   AGRUPACIÓN DE COLORES Y FUENTES (Variables)
+   AGRUPACIÓN DE COLORES Y FUENTES (Variables UIColors)
    ========================================================================== */
 :root {
+  /* ------------------------------------------------------------------------
+     Escala cromática UIColors: Dorado Mágico (Hogwarts Gold)
+     ------------------------------------------------------------------------ */
+  --gold-50:  #fdfbf3;
+  --gold-100: #f8f1d8;
+  --gold-200: #f2e0ad;
+  --gold-300: #e7c777;
+  --gold-400: #dbad47;
+  --gold-500: #c39b34; /* Base Principal */
+  --gold-600: #a37a28;
+  --gold-700: #825b24;
+  --gold-800: #6c4923;
+  --gold-900: #5b3e21;
+  --gold-950: #35200f;
+
+  /* ------------------------------------------------------------------------
+     Escalas cromáticas UIColors por Casas de Hogwarts
+     ------------------------------------------------------------------------ */
+  /* Gryffindor (Escarlata y Oro) */
+  --gryffindor-100: #ffe1e1;
+  --gryffindor-300: #ffa0a0;
+  --gryffindor-500: #ae0001; /* Base */
+  --gryffindor-700: #790001;
+  --gryffindor-900: #55090b;
+
+  /* Slytherin (Verde Esmeralda y Plata) */
+  --slytherin-100: #e1f2e5;
+  --slytherin-300: #98cea6;
+  --slytherin-500: #2a623d; /* Base */
+  --slytherin-700: #285d3d;
+  --slytherin-900: #1e3e2c;
+
+  /* Ravenclaw (Azul Bronce) */
+  --ravenclaw-100: #e4e8f3;
+  --ravenclaw-300: #adbcd7;
+  --ravenclaw-500: #222f5b; /* Base */
+  --ravenclaw-700: #394e85;
+  --ravenclaw-900: #2d3a5a;
+
+  /* Hufflepuff (Amarillo y Negro) */
+  --hufflepuff-100: #fdf7e3;
+  --hufflepuff-300: #f7df94;
+  --hufflepuff-500: #f0c75e; /* Base */
+  --hufflepuff-700: #b97318;
+  --hufflepuff-900: #7a491a;
+
+  /* ------------------------------------------------------------------------
+     Variables del Sistema / Aliases (Conectados a UIColors)
+     ------------------------------------------------------------------------ */
   --fondo-oscuro: #0a0c10;
   --fondo-tarjeta: #121620;
-  --dorado: #c39b34;
-  --dorado-brillante: #f3ca65;
-  --texto-claro: #f5f1e6;
+  --dorado: var(--gold-500);
+  --dorado-brillante: var(--gold-300);
+  --texto-claro: var(--gold-50);
   --texto-gris: #a0aab5;
   --fuente-titulos: 'Cinzel', serif;
   --fuente-cuerpo: 'Lora', serif;
   
-  /* Colores de las Casas de Hogwarts */
-  --gryffindor-color: #ae0001;
+  /* Colores principales de las Casas */
+  --gryffindor-color: var(--gryffindor-500);
   --gryffindor-dorado: #eeba30;
-  --slytherin-color: #2a623d;
+  --slytherin-color: var(--slytherin-500);
   --slytherin-plata: #aaaaaa;
-  --ravenclaw-color: #222f5b;
+  --ravenclaw-color: var(--ravenclaw-500);
   --ravenclaw-bronce: #946b2d;
-  --hufflepuff-color: #f0c75e;
+  --hufflepuff-color: var(--hufflepuff-500);
   --hufflepuff-negro: #372e29;
 }
 
@@ -74,20 +123,29 @@ main {
 .logo {
   font-family: var(--fuente-titulos);
   font-size: 1.6rem;
-  color: var(--dorado);
+  color: var(--dorado) !important;
   letter-spacing: 2px;
   text-decoration: none;
   font-weight: bold;
 }
 
+.navbar-toggler {
+  border-color: var(--dorado) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(80%) sepia(40%) saturate(800%) hue-rotate(5deg);
+}
+
 .menu {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 15px;
 }
 
-.menu a {
-  color: var(--texto-claro);
+.menu a,
+.menu .nav-link {
+  color: var(--texto-claro) !important;
   text-decoration: none;
   font-family: var(--fuente-titulos);
   font-size: 0.95rem;
@@ -96,13 +154,15 @@ main {
   border-bottom: 2px solid transparent;
 }
 
-.menu a:hover {
-  color: var(--dorado);
+.menu a:hover,
+.menu .nav-link:hover {
+  color: var(--dorado) !important;
 }
 
 /* Resaltado de la página activa */
-.menu a.activo {
-  color: var(--dorado-brillante);
+.menu a.activo,
+.menu .nav-link.activo {
+  color: var(--dorado-brillante) !important;
   border-bottom: 2px solid var(--dorado-brillante);
 }
 
@@ -123,31 +183,31 @@ main {
 .main-inicio {
   background-image: 
     linear-gradient(to bottom, rgba(10, 12, 16, 0.3) 0%, rgba(10, 12, 16, 0.9) 70%, var(--fondo-oscuro) 100%),
-    url('../img/b-hogwarts.webp');
+    url('../img/fondos/b-hogwarts.webp');
 }
 
 .main-sombrero {
   background-image: 
     linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 80%, var(--fondo-oscuro) 100%),
-    url('../img/b-sombrero.jpg');
+    url('../img/fondos/b-sombrero.jpg');
 }
 
 .main-casas {
   background-image: 
     linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
-    url('../img/b-comedor.jpg');
+    url('../img/fondos/b-comedor.jpg');
 }
 
 .main-hechizos {
   background-image: 
     linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
-    url('../img/b-hogsmeade.jpeg');
+    url('../img/fondos/b-hogsmeade.jpeg');
 }
 
 .main-registro {
   background-image: 
     linear-gradient(to bottom, rgba(10, 12, 16, 0.4) 0%, rgba(10, 12, 16, 0.95) 85%, var(--fondo-oscuro) 100%),
-    url('../img/b-expreso.jpg');
+    url('../img/fondos/b-expreso.jpg');
 }
 
 /* ==========================================================================
@@ -230,9 +290,6 @@ main {
 }
 
 .grid-intro-cartas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 30px;
   margin-bottom: 40px;
 }
 
@@ -281,6 +338,35 @@ main {
 
 .carta-intro .enlace-carta:hover {
   color: var(--texto-claro);
+}
+
+/* ==========================================================================
+   ESTILOS DE LA SECCIÓN HISTORIA DEL SOMBRERO
+   ========================================================================== */
+.card-historia {
+  background-color: rgba(18, 22, 32, 0.7) !important;
+  border: 1px solid rgba(195, 155, 52, 0.25) !important;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-historia {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.texto-historia {
+  color: var(--texto-gris);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.img-historia {
+  border: 2px solid rgba(195, 155, 52, 0.4);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
 }
 
 /* ==========================================================================
@@ -414,9 +500,6 @@ main {
 }
 
 .grid-casas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 25px;
   margin-top: 40px;
 }
 
@@ -836,6 +919,79 @@ select.input-magico option {
 }
 
 /* ==========================================================================
+   ESTILOS DE HARRY POTTER Y EL LEGADO MALDITO (SwiperJS)
+   ========================================================================== */
+.seccion-legado-maldito,
+.seccion-galeria-casas {
+  margin: 40px auto;
+  padding: 40px 20px;
+  background-color: rgba(18, 22, 32, 0.7);
+  border: 1px solid rgba(195, 155, 52, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  max-width: 950px;
+}
+
+.titulo-legado,
+.titulo-galeria-casas {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+  font-size: 2.2rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  letter-spacing: 1px;
+}
+
+.desc-legado {
+  color: var(--texto-gris);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 800px;
+}
+
+.swiper-legado-maldito,
+.swiper-galeria-casas {
+  width: 100%;
+  max-width: 850px;
+  padding-bottom: 50px; /* Espacio para la paginación */
+}
+
+.swiper-legado-maldito .swiper-slide,
+.swiper-galeria-casas .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.contenedor-foto-completa {
+  width: 100%;
+  height: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 45px;
+}
+
+.img-completa {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 2px solid rgba(195, 155, 52, 0.4);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img-completa:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(195, 155, 52, 0.3);
+}
+
+/* ==========================================================================
    DISEÑO ADAPTATIVO (Media Queries)
    ========================================================================== */
 @media (max-width: 768px) {
@@ -881,5 +1037,112 @@ select.input-magico option {
   .boton-opcion-label {
     padding: 10px 18px;
     font-size: 0.9rem;
+  }
+
+  .contenedor-foto-completa {
+    height: 340px;
+    padding: 10px 25px;
+  }
+}
+
+/* ==========================================================================
+   ESTILOS DEL QUIZ INTERACTIVO DEL SOMBRERO
+   ========================================================================== */
+.pregunta-card {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(195, 155, 52, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.pregunta-titulo {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado-brillante);
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+.opciones-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.opcion-quiz {
+  display: flex;
+  align-items: center;
+  padding: 12px 18px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(160, 170, 181, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.opcion-quiz:hover {
+  background-color: rgba(195, 155, 52, 0.1);
+  border-color: var(--dorado);
+  transform: translateX(4px);
+}
+
+.opcion-quiz input[type="radio"] {
+  accent-color: var(--dorado);
+  margin-right: 12px;
+  width: 18px;
+  height: 18px;
+}
+
+.opcion-quiz:has(input:checked) {
+  border-color: var(--dorado-brillante);
+  background-color: rgba(195, 155, 52, 0.18);
+  box-shadow: 0 0 10px rgba(195, 155, 52, 0.2);
+}
+
+.opcion-texto {
+  color: var(--texto-claro);
+  font-size: 1rem;
+}
+
+.card-historia {
+  background-color: var(--fondo-tarjeta) !important;
+  border: 1px solid rgba(195, 155, 52, 0.3) !important;
+}
+
+.titulo-historia {
+  font-family: var(--fuente-titulos);
+  color: var(--dorado);
+}
+
+/* ==========================================================================
+   CURSOR MÁGICO DE VARITA
+   ========================================================================== */
+body, button, a, input, select, label, .btn, .nav-link {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cline x1='4' y1='28' x2='22' y2='10' stroke='%23865c22' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='22' y1='10' x2='26' y2='6' stroke='%23f3ca65' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpolygon points='26,1 27.5,4.5 31,6 27.5,7.5 26,11 24.5,7.5 21,6 24.5,4.5' fill='%23ffffff'/%3E%3Cpolygon points='26,2 27,4.5 29.5,6 27,7.5 26,10 25,7.5 22.5,6 25,4.5' fill='%23f3ca65'/%3E%3C/svg%3E") 26 6, auto !important;
+}
+
+/* ==========================================================================
+   ANIMACIÓN DE EXPLOSIÓN DE CHISPAS MÁGICAS AL CLIC
+   ========================================================================== */
+.spark {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px currentColor; /* Brillo neón mágico */
+  pointer-events: none; /* Para que no bloquee otros clics */
+  z-index: 999999;
+  animation: explode 0.8s ease-out forwards;
+}
+
+/* Keyframes de la explosión */
+@keyframes explode {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  100% {
+    /* Utiliza la distancia aleatoria calculada en JS */
+    transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(0);
+    opacity: 0;
   }
 }

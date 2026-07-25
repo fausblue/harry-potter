@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter - Casas de Hogwarts</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- SwiperJS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <!-- AOS (Animate On Scroll) CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- Cabecera de Navegación con Bootstrap Navbar Responsive -->
+  <header class="header-principal sticky-top navbar navbar-expand-lg navbar-dark p-0">
+    <div class="container py-2">
+      <a href="../index.html" class="navbar-brand logo me-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal
+        Harry Potter</a>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion"
+        aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <nav class="navbar-nav ms-auto menu gap-2">
+          <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i>Inicio</a>
+          <a href="sombrero.html" class="nav-link"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+          <a href="casas.html" class="nav-link activo"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+          <a href="hechizos.html" class="nav-link"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+          <a href="registro.html" class="nav-link"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido de las Casas de Hogwarts -->
+  <main class="main-casas">
+    <section class="seccion-casas container py-5">
+      <h1 class="titulo-seccion text-center" data-aos="fade-down"><i class="fa-solid fa-shield-halved"></i> Las Cuatro
+        Casas de Hogwarts</h1>
+      <p class="instruccion text-center mx-auto mb-4" style="max-width: 700px;" data-aos="fade-up">
+        Hogwarts está dividido en cuatro casas fundadas por los magos más sobresalientes de la época medieval. Cada una
+        de ellas valora diferentes rasgos de personalidad y virtudes en sus estudiantes.
+      </p>
+
+      <div class="row g-4 grid-casas">
+
+        <!-- Gryffindor -->
+        <div class="col-12 col-md-6" data-aos="flip-left" data-aos-delay="100">
+          <article class="tarjeta-casa gryffindor h-100">
+            <div class="escudo-icono">🦁</div>
+            <h2 class="nombre-casa">Gryffindor</h2>
+            <p class="lema-casa">"Donde habitan los valientes de corazón"</p>
+            <div class="atributos-casa">
+              <span class="tag-atributo"><i class="fa-solid fa-fire"></i>Valor</span>
+              <span class="tag-atributo"><i class="fa-solid fa-shield-heart"></i>Coraje</span>
+              <span class="tag-atributo"><i class="fa-solid fa-bolt"></i>Osadía</span>
+            </div>
+            <p class="descripcion-casa">
+              Fundada por <strong>Godric Gryffindor</strong>. Sus colores son el escarlata y el oro, y su elemento es el
+              fuego. Sus miembros se caracterizan por su valentía, honor y caballerosidad, dispuestos a defender lo que
+              es correcto ante cualquier adversidad.
+            </p>
+          </article>
+        </div>
+
+        <!-- Slytherin -->
+        <div class="col-12 col-md-6" data-aos="flip-left" data-aos-delay="200">
+          <article class="tarjeta-casa slytherin h-100">
+            <div class="escudo-icono">🐍</div>
+            <h2 class="nombre-casa">Slytherin</h2>
+            <p class="lema-casa">"La astucia y la ambición guían a la grandeza"</p>
+            <div class="atributos-casa">
+              <span class="tag-atributo"><i class="fa-solid fa-eye"></i>Astucia</span>
+              <span class="tag-atributo"><i class="fa-solid fa-gem"></i>Ambición</span>
+              <span class="tag-atributo"><i class="fa-solid fa-crown"></i>Liderazgo</span>
+            </div>
+            <p class="descripcion-casa">
+              Fundada por <strong>Salazar Slytherin</strong>. Sus colores son el verde esmeralda y el plata, y su
+              elemento es el agua. Sus miembros se caracterizan por su inteligencia, pragmatismo, determinación y una
+              gran ambición para alcanzar el éxito en sus metas.
+            </p>
+          </article>
+        </div>
+
+        <!-- Ravenclaw -->
+        <div class="col-12 col-md-6" data-aos="flip-left" data-aos-delay="300">
+          <article class="tarjeta-casa ravenclaw h-100">
+            <div class="escudo-icono">🦅</div>
+            <h2 class="nombre-casa">Ravenclaw</h2>
+            <p class="lema-casa">"Una mente sin límites es el mayor tesoro"</p>
+            <div class="atributos-casa">
+              <span class="tag-atributo"><i class="fa-solid fa-brain"></i>Intelecto</span>
+              <span class="tag-atributo"><i class="fa-solid fa-magnifying-glass"></i>Curiosidad</span>
+              <span class="tag-atributo"><i class="fa-solid fa-book-open"></i>Sabiduría</span>
+            </div>
+            <p class="descripcion-casa">
+              Fundada por <strong>Rowena Ravenclaw</strong>. Sus colores son el azul y el bronce, y su elemento es el
+              aire. Sus miembros destacan por su intelecto, creatividad, sabiduría, y un constante deseo de aprender y
+              expandir sus horizontes de conocimiento.
+            </p>
+          </article>
+        </div>
+
+        <!-- Hufflepuff -->
+        <div class="col-12 col-md-6" data-aos="flip-left" data-aos-delay="400">
+          <article class="tarjeta-casa hufflepuff h-100">
+            <div class="escudo-icono">🦡</div>
+            <h2 class="nombre-casa">Hufflepuff</h2>
+            <p class="lema-casa">"Lealtad, paciencia y trabajo constante ante todo"</p>
+            <div class="atributos-casa">
+              <span class="tag-atributo"><i class="fa-solid fa-handshake"></i>Lealtad</span>
+              <span class="tag-atributo"><i class="fa-solid fa-hammer"></i>Esfuerzo</span>
+              <span class="tag-atributo"><i class="fa-solid fa-hourglass-half"></i>Paciencia</span>
+            </div>
+            <p class="descripcion-casa">
+              Fundada por <strong>Helga Hufflepuff</strong>. Sus colores son el amarillo y el negro, y su elemento es la
+              tierra. Sus miembros destacan por su lealtad inquebrantable, honestidad, tolerancia, humildad y un
+              profundo aprecio por el trabajo duro y justo.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección Galería de las Casas con SwiperJS -->
+    <section class="seccion-galeria-casas container py-4" data-aos="fade-up">
+      <h2 class="titulo-galeria-casas text-center">
+        <i class="fa-solid fa-bed me-2"></i>Dormitorios y Salas Comunes
+      </h2>
+      <p class="desc-legado text-center mx-auto mb-4">
+        Explora los dormitorios y salas comunes de Gryffindor, Hufflepuff, Ravenclaw y Slytherin.
+      </p>
+
+      <div class="swiper swiper-galeria-casas">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-1g.jpg" alt="Gryffindor 1" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-2g.jpg" alt="Gryffindor 2" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-3h.jpg" alt="Hufflepuff 1" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-4h.jpg" alt="Hufflepuff 2" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-5r.jpg" alt="Ravenclaw 1" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-6r.jpg" alt="Ravenclaw 2" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-7s.jpg" alt="Slytherin 1" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="../img/casas/h-8s.jpg" alt="Slytherin 2" class="img-completa">
+            </div>
+          </div>
+        </div>
+        <!-- Controles de Navegación y Paginación -->
+        <div class="swiper-pagination swiper-pagination-casas"></div>
+        <div class="swiper-button-prev swiper-button-prev-casas"></div>
+        <div class="swiper-button-next swiper-button-next-casas"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- SwiperJS JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <!-- AOS (Animate On Scroll) JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Inicializar AOS
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+
+      // Inicializar Swiper Galería de Casas
+      const swiperCasas = new Swiper('.swiper-galeria-casas', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: '.swiper-pagination-casas',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next-casas',
+          prevEl: '.swiper-button-prev-casas',
+        },
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        }
+      });
+    });
+  </script>
+  <!-- Script de Magia (Cursor y Chispas) -->
+  <script src="../js/magic.js"></script>
+</body>
+
+</html>

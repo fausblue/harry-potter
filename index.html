@@ -5,34 +5,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portal Harry Potter - Bienvenidos a Hogwarts</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Font Awesome CDN -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <!-- SwiperJS CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <!-- AOS (Animate On Scroll) CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-  <!-- Cabecera de Navegación común -->
-  <header class="header-principal">
-    <div class="contenedor-navegacion">
-      <a href="index.html" class="logo"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
-      <nav class="menu">
-        <a href="index.html" class="activo"><i class="fa-solid fa-house"></i>Inicio</a>
-        <a href="sombrero.html"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
-        <a href="casas.html"><i class="fa-solid fa-shield-halved"></i>Casas</a>
-        <a href="hechizos.html"><i class="fa-solid fa-scroll"></i>Hechizos</a>
-        <a href="registro.html"><i class="fa-solid fa-pen-nib"></i>Registro</a>
-      </nav>
+  <!-- Cabecera de Navegación con Bootstrap Navbar Responsive -->
+  <header class="header-principal sticky-top navbar navbar-expand-lg navbar-dark p-0">
+    <div class="container py-2">
+      <a href="index.html" class="navbar-brand logo me-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry
+        Potter</a>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion"
+        aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <nav class="navbar-nav ms-auto menu gap-2">
+          <a href="index.html" class="nav-link activo"><i class="fa-solid fa-house"></i>Inicio</a>
+          <a href="html/sombrero.html" class="nav-link"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+          <a href="html/casas.html" class="nav-link"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+          <a href="html/hechizos.html" class="nav-link"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+          <a href="html/registro.html" class="nav-link"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <!-- Contenido principal de la página de Inicio -->
   <main class="main-inicio">
     <!-- Sección Hero -->
-    <section class="seccion-hero">
-      <div class="contenido-hero">
+    <section class="seccion-hero container">
+      <div class="contenido-hero" data-aos="fade-down" data-aos-duration="1000">
         <h1 class="titulo-principal">Bienvenidos a Hogwarts</h1>
         <p class="subtitulo">La magia te espera, joven hechicero</p>
         <p class="descripcion">
@@ -41,21 +52,24 @@
         </p>
 
         <!-- Sección de Personajes con SwiperJS -->
-        <div class="seccion-personajes">
+        <div class="seccion-personajes" data-aos="zoom-in" data-aos-delay="200">
           <h2 class="titulo-personajes"><i class="fa-solid fa-wand-magic-sparkles"></i> Personajes Principales</h2>
           <div class="swiper swiper-personajes">
             <div class="swiper-wrapper">
-              
+
               <!-- Slide 1: Harry Potter -->
               <div class="swiper-slide">
                 <div class="tarjeta-personaje">
                   <div class="contenedor-foto">
-                    <img src="img/c-harry-potter.webp" alt="Harry Potter">
+                    <img src="img/personajes/c-harry-potter.webp" alt="Harry Potter">
                   </div>
                   <div class="info-personaje">
                     <h3>Harry Potter</h3>
                     <p>
-                      Se profetizó que Harry Potter sería la ruina de Lord Voldemort. Es conocido en el mundo mágico como 'El niño que sobrevivió' tras convertirse en el único superviviente de la maldición asesina cuando era solo un bebé. A los once años descubre que es un mago, ingresa a Hogwarts y emprende grandes aventuras junto a sus inseparables amigos Ron y Hermione.
+                      Se profetizó que Harry Potter sería la ruina de Lord Voldemort. Es conocido en el mundo mágico
+                      como 'El niño que sobrevivió' tras convertirse en el único superviviente de la maldición asesina
+                      cuando era solo un bebé. A los once años descubre que es un mago, ingresa a Hogwarts y emprende
+                      grandes aventuras junto a sus inseparables amigos Ron y Hermione.
                     </p>
                   </div>
                 </div>
@@ -65,12 +79,15 @@
               <div class="swiper-slide">
                 <div class="tarjeta-personaje">
                   <div class="contenedor-foto">
-                    <img src="img/c-hermione-granger.webp" alt="Hermione Granger">
+                    <img src="img/personajes/c-hermione-granger.webp" alt="Hermione Granger">
                   </div>
                   <div class="info-personaje">
                     <h3>Hermione Granger</h3>
                     <p>
-                      Hermione Granger es la inteligente mejor amiga de Harry y Ron. Nacida de muggles, destaca como una de las brujas más brillantes de su generación. Aunque es sumamente estudiosa y lógica, demuestra ser una verdadera Gryffindor al utilizar su valentía, lealtad y astucia para resolver problemas peligrosos en la lucha contra Lord Voldemort.
+                      Hermione Granger es la inteligente mejor amiga de Harry y Ron. Nacida de muggles, destaca como una
+                      de las brujas más brillantes de su generación. Aunque es sumamente estudiosa y lógica, demuestra
+                      ser una verdadera Gryffindor al utilizar su valentía, lealtad y astucia para resolver problemas
+                      peligrosos en la lucha contra Lord Voldemort.
                     </p>
                   </div>
                 </div>
@@ -80,12 +97,15 @@
               <div class="swiper-slide">
                 <div class="tarjeta-personaje">
                   <div class="contenedor-foto">
-                    <img src="img/c-ron-weasley.webp" alt="Ron Weasley">
+                    <img src="img/personajes/c-ron-weasley.webp" alt="Ron Weasley">
                   </div>
                   <div class="info-personaje">
                     <h3>Ron Weasley</h3>
                     <p>
-                      Ron Weasley es el leal mejor amigo de Harry y Hermione. Pelirrojo e impulsivo, es el sexto hermano de una numerosa y humilde familia mágica. Aunque suele lidiar con vivir bajo la sombra de la fama de Harry, su gran valentía, sentido del humor y desinterés lo convierten en una pieza fundamental para el éxito del trío en todas sus aventuras.
+                      Ron Weasley es el leal mejor amigo de Harry y Hermione. Pelirrojo e impulsivo, es el sexto hermano
+                      de una numerosa y humilde familia mágica. Aunque suele lidiar con vivir bajo la sombra de la fama
+                      de Harry, su gran valentía, sentido del humor y desinterés lo convierten en una pieza fundamental
+                      para el éxito del trío en todas sus aventuras.
                     </p>
                   </div>
                 </div>
@@ -95,12 +115,15 @@
               <div class="swiper-slide">
                 <div class="tarjeta-personaje">
                   <div class="contenedor-foto">
-                    <img src="img/c-albus-dumbledore.webp" alt="Albus Dumbledore">
+                    <img src="img/personajes/c-albus-dumbledore.webp" alt="Albus Dumbledore">
                   </div>
                   <div class="info-personaje">
                     <h3>Albus Dumbledore</h3>
                     <p>
-                      Albus Dumbledore es el sabio director de Hogwarts y fundador de la Orden del Fénix, creada para combatir a Lord Voldemort. Es considerado el mago más poderoso de su época y el único al que el Señor Tenebroso ha temido. Dumbledore actúa como mentor y figura de apoyo para Harry, guiándolo en su destino para restaurar la paz escolar y del mundo.
+                      Albus Dumbledore es el sabio director de Hogwarts y fundador de la Orden del Fénix, creada para
+                      combatir a Lord Voldemort. Es considerado el mago más poderoso de su época y el único al que el
+                      Señor Tenebroso ha temido. Dumbledore actúa como mentor y figura de apoyo para Harry, guiándolo en
+                      su destino para restaurar la paz escolar y del mundo.
                     </p>
                   </div>
                 </div>
@@ -110,12 +133,15 @@
               <div class="swiper-slide">
                 <div class="tarjeta-personaje">
                   <div class="contenedor-foto">
-                    <img src="img/c-lord-voldemort.webp" alt="Lord Voldemort">
+                    <img src="img/personajes/c-lord-voldemort.webp" alt="Lord Voldemort">
                   </div>
                   <div class="info-personaje">
                     <h3>Lord Voldemort / Tom Riddle</h3>
                     <p>
-                      Nacido como Tom Riddle, Lord Voldemort es el mago oscuro más temible y poderoso de la historia. Líder de los Mortífagos, busca imponer la supremacía de la sangre pura y alcanzar la inmortalidad. Tras perder su cuerpo al intentar asesinar al bebé Harry Potter, dedica años a conspirar en las sombras para recuperar su poder y someter al mundo.
+                      Nacido como Tom Riddle, Lord Voldemort es el mago oscuro más temible y poderoso de la historia.
+                      Líder de los Mortífagos, busca imponer la supremacía de la sangre pura y alcanzar la inmortalidad.
+                      Tras perder su cuerpo al intentar asesinar al bebé Harry Potter, dedica años a conspirar en las
+                      sombras para recuperar su poder y someter al mundo.
                     </p>
                   </div>
                 </div>
@@ -129,60 +155,113 @@
           </div>
         </div>
 
-        <!--<a href="sombrero.html" class="boton-magico"><i class="fa-solid fa-hat-wizard"></i>Comenzar Selección</a>-->
       </div>
     </section>
 
-    <!-- Sección de Introducción con Tarjetas de Contenido -->
-    <section class="seccion-intro">
-      <h2>Explora el Portal de la Magia</h2>
+    <!-- Sección de Introducción con Tarjetas en Bootstrap Grid y Animaciones AOS -->
+    <section class="seccion-intro container py-4">
+      <h2 data-aos="fade-up">Explora el Portal de la Magia</h2>
 
-      <div class="grid-intro-cartas">
+      <div class="row g-4 grid-intro-cartas">
 
         <!-- Tarjeta Sombrero -->
-        <article class="carta-intro">
-          <i class="fa-solid fa-hat-wizard icon-intro"></i>
-          <h3>Sombrero Seleccionador</h3>
-          <p>
-            ¿Virtud o astucia? ¿Lealtad o intelecto? Deja que el Sombrero Seleccionador analice tus virtudes y te asigne
-            a tu casa ideal en Hogwarts mediante nuestro test mágico interactivo.
-          </p>
-          <a href="sombrero.html" class="enlace-carta">Probar Test &rarr;</a>
-        </article>
+        <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <article class="carta-intro h-100">
+            <i class="fa-solid fa-hat-wizard icon-intro"></i>
+            <h3>Sombrero Seleccionador</h3>
+            <p>
+              ¿Virtud o astucia? ¿Lealtad o intelecto? Deja que el Sombrero Seleccionador analice tus virtudes y te
+              asigne
+              a tu casa ideal en Hogwarts mediante nuestro test mágico interactivo.
+            </p>
+            <a href="html/sombrero.html" class="enlace-carta mt-auto">Probar Test &rarr;</a>
+          </article>
+        </div>
 
         <!-- Tarjeta Casas -->
-        <article class="carta-intro">
-          <i class="fa-solid fa-shield-halved icon-intro"></i>
-          <h3>Casas de Hogwarts</h3>
-          <p>
-            Gryffindor, Slytherin, Ravenclaw y Hufflepuff. Cada una posee una identidad, historia y valores únicos.
-            Conoce a los fundadores y las características distintivas de cada casa.
-          </p>
-          <a href="casas.html" class="enlace-carta">Ver las Casas &rarr;</a>
-        </article>
+        <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <article class="carta-intro h-100">
+            <i class="fa-solid fa-shield-halved icon-intro"></i>
+            <h3>Casas de Hogwarts</h3>
+            <p>
+              Gryffindor, Slytherin, Ravenclaw y Hufflepuff. Cada una posee una identidad, historia y valores únicos.
+              Conoce a los fundadores y las características distintivas de cada casa.
+            </p>
+            <a href="html/casas.html" class="enlace-carta mt-auto">Ver las Casas &rarr;</a>
+          </article>
+        </div>
 
         <!-- Tarjeta Hechizos -->
-        <article class="carta-intro">
-          <i class="fa-solid fa-wand-magic-sparkles icon-intro"></i>
-          <h3>Catálogo de Hechizos</h3>
-          <p>
-            Desde el encantamiento de levitación hasta el encantamiento Patronus. Explora nuestra biblioteca de hechizos
-            fundamentales con sus nombres, tipos, pronunciaciones y efectos prácticos.
-          </p>
-          <a href="hechizos.html" class="enlace-carta">Estudiar Hechizos &rarr;</a>
-        </article>
+        <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <article class="carta-intro h-100">
+            <i class="fa-solid fa-wand-magic-sparkles icon-intro"></i>
+            <h3>Catálogo de Hechizos</h3>
+            <p>
+              Desde el encantamiento de levitación hasta el encantamiento Patronus. Explora nuestra biblioteca de
+              hechizos
+              fundamentales con sus nombres, tipos, pronunciaciones y efectos prácticos.
+            </p>
+            <a href="html/hechizos.html" class="enlace-carta mt-auto">Estudiar Hechizos &rarr;</a>
+          </article>
+        </div>
 
         <!-- Tarjeta Registro -->
-        <article class="carta-intro">
-          <i class="fa-solid fa-pen-nib icon-intro"></i>
-          <h3>Matrícula Hogwarts</h3>
-          <p>
-            ¿Estás listo para iniciar tus estudios mágicos? Completa el formulario de inscripción oficial para recibir
-            tu carta de admisión e iniciar el proceso de matrícula escolar.
-          </p>
-          <a href="registro.html" class="enlace-carta">Regístrate Aquí &rarr;</a>
-        </article>
+        <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <article class="carta-intro h-100">
+            <i class="fa-solid fa-pen-nib icon-intro"></i>
+            <h3>Matrícula Hogwarts</h3>
+            <p>
+              ¿Estás listo para iniciar tus estudios mágicos? Completa el formulario de inscripción oficial para recibir
+              tu carta de admisión e iniciar el proceso de matrícula escolar.
+            </p>
+            <a href="html/registro.html" class="enlace-carta mt-auto">Regístrate Aquí &rarr;</a>
+          </article>
+        </div>
 
+      </div>
+    </section>
+
+    <!-- Sección Harry Potter y el Legado Maldito con SwiperJS -->
+    <section class="seccion-legado-maldito container py-4" data-aos="fade-up">
+      <h2 class="titulo-legado text-center">
+        <i class="fa-solid fa-book-journal-whills me-2"></i>Harry Potter y el Legado Maldito
+      </h2>
+      <p class="desc-legado text-center mx-auto mb-4">
+        Es una obra escrita por Jack Thorne a partir de una historia original de Thorne, J. K. Rowling y John Tiffany. La trama ocurre diecinueve años después de los eventos de la novela de Rowling Harry Potter y las Reliquias de la Muerte.
+      </p>
+
+      <div class="swiper swiper-legado-maldito">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="img/lm/lm-1.jpg" alt="Harry Potter y el Legado Maldito 1" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="img/lm/lm-2.jpg" alt="Harry Potter y el Legado Maldito 2" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="img/lm/lm-3.jpg" alt="Harry Potter y el Legado Maldito 3" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="img/lm/lm-4.jpg" alt="Harry Potter y el Legado Maldito 4" class="img-completa">
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="contenedor-foto-completa">
+              <img src="img/lm/lm-5.jpg" alt="Harry Potter y el Legado Maldito 5" class="img-completa">
+            </div>
+          </div>
+        </div>
+        <!-- Controles de Navegación y Paginación -->
+        <div class="swiper-pagination swiper-pagination-legado"></div>
+        <div class="swiper-button-prev swiper-button-prev-legado"></div>
+        <div class="swiper-button-next swiper-button-next-legado"></div>
       </div>
     </section>
   </main>
@@ -192,11 +271,22 @@
     <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
   </footer>
 
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <!-- SwiperJS JavaScript -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
-  <!-- Inicialización de Swiper -->
+  <!-- AOS (Animate On Scroll) JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <!-- Inicialización de Librerías -->
   <script>
     document.addEventListener('DOMContentLoaded', function () {
+      // Inicializar AOS
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+
+      // Inicializar Swiper de Personajes
       const swiper = new Swiper('.swiper-personajes', {
         loop: true,
         slidesPerView: 1,
@@ -214,8 +304,29 @@
           disableOnInteraction: true,
         }
       });
+
+      // Inicializar Swiper de Legado Maldito
+      const swiperLegado = new Swiper('.swiper-legado-maldito', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: '.swiper-pagination-legado',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next-legado',
+          prevEl: '.swiper-button-prev-legado',
+        },
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        }
+      });
     });
   </script>
+  <!-- Script de Magia (Cursor y Chispas) -->
+  <script src="js/magic.js"></script>
 </body>
 
 </html>

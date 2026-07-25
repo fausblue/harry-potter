@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Harry Potter - Matrícula Hogwarts</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS (Animate On Scroll) CSS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Cabecera de Navegación con Bootstrap Navbar Responsive -->
+  <header class="header-principal sticky-top navbar navbar-expand-lg navbar-dark p-0">
+    <div class="container py-2">
+      <a href="../index.html" class="navbar-brand logo me-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Portal Harry Potter</a>
+      <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <nav class="navbar-nav ms-auto menu gap-2">
+          <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i>Inicio</a>
+          <a href="sombrero.html" class="nav-link"><i class="fa-solid fa-hat-wizard"></i>Sombrero</a>
+          <a href="casas.html" class="nav-link"><i class="fa-solid fa-shield-halved"></i>Casas</a>
+          <a href="hechizos.html" class="nav-link"><i class="fa-solid fa-scroll"></i>Hechizos</a>
+          <a href="registro.html" class="nav-link activo"><i class="fa-solid fa-pen-nib"></i>Registro</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Formulario de Registro / Matrícula Hogwarts -->
+  <main class="main-registro">
+    <section class="seccion-registro container py-5">
+      <h1 class="titulo-seccion text-center" data-aos="fade-down"><i class="fa-solid fa-pen-nib"></i> Matrícula en Hogwarts</h1>
+      <p class="instruccion text-center mx-auto mb-4" style="max-width: 600px;" data-aos="fade-up">
+        Completa este formulario de inscripción oficial del Ministerio de Magia para solicitar tu ingreso al colegio de Hogwarts y recibir tu carta de admisión.
+      </p>
+
+      <form action="#" method="POST" class="formulario-registro mx-auto" style="max-width: 600px;" data-aos="zoom-in" data-aos-delay="200" onsubmit="alert('¡Tu inscripción ha sido enviada con éxito por lechuza! Pronto recibirás noticias en tu ventana.'); return false;">
+        
+        <!-- Nombre Completo -->
+        <div class="mb-3 grupo-campo">
+          <label for="nombre" class="form-label"><i class="fa-solid fa-user"></i> Nombre Completo del Mago / Bruja</label>
+          <input type="text" id="nombre" name="nombre" class="form-control input-magico" placeholder="Ej. Harry James Potter" required>
+        </div>
+
+        <!-- Correo Electrónico (Muggle o Mágico) -->
+        <div class="mb-3 grupo-campo">
+          <label for="email" class="form-label"><i class="fa-solid fa-envelope"></i> Correo Electrónico (Contacto)</label>
+          <input type="email" id="email" name="email" class="form-control input-magico" placeholder="Ej. hpotter@hogwarts.edu.pe" required>
+        </div>
+
+        <!-- Casa Preferida -->
+        <div class="mb-3 grupo-campo">
+          <label for="casa-preferencia" class="form-label"><i class="fa-solid fa-shield-halved"></i> Casa de Hogwarts de Preferencia</label>
+          <select id="casa-preferencia" name="casa_preferencia" class="form-select input-magico" required>
+            <option value="" disabled selected>-- Elige una casa --</option>
+            <option value="gryffindor">Gryffindor</option>
+            <option value="slytherin">Slytherin</option>
+            <option value="ravenclaw">Ravenclaw</option>
+            <option value="hufflepuff">Hufflepuff</option>
+            <option value="ninguna">Sin preferencia / Que decida el sombrero</option>
+          </select>
+        </div>
+
+        <!-- Materia de Interés -->
+        <div class="mb-3 grupo-campo">
+          <label class="form-label d-block"><i class="fa-solid fa-book-open"></i> Materia Mágica de Mayor Interés</label>
+          <div class="contenedor-radios d-flex flex-wrap gap-3">
+            <label class="opcion-radio form-check-label">
+              <input type="radio" name="materia" value="dcao" class="form-check-input me-1" required>
+              Defensa Contra las Artes Oscuras
+            </label>
+            <label class="opcion-radio form-check-label">
+              <input type="radio" name="materia" value="pociones" class="form-check-input me-1">
+              Pociones
+            </label>
+            <label class="opcion-radio form-check-label">
+              <input type="radio" name="materia" value="encantamientos" class="form-check-input me-1">
+              Encantamientos
+            </label>
+            <label class="opcion-radio form-check-label">
+              <input type="radio" name="materia" value="herbologia" class="form-check-input me-1">
+              Herbología
+            </label>
+          </div>
+        </div>
+
+        <!-- Boletín por Lechuza -->
+        <div class="mb-4 grupo-campo">
+          <label class="opcion-checkbox form-check-label">
+            <input type="checkbox" name="boletin" value="lechuza" class="form-check-input me-2" checked>
+            <i class="fa-solid fa-feather-pointed"></i> Deseo recibir correspondencia mensual y novedades del colegio vía Lechuza.
+          </label>
+        </div>
+
+        <!-- Botón de Envío -->
+        <button type="submit" class="boton-enviar w-100 btn btn-warning fw-bold py-3"><i class="fa-solid fa-paper-plane me-2"></i> Enviar Matrícula por Lechuza</button>
+
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página común -->
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Portal Harry Potter | Curso de Diseño y Desarrollo Web</p>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS (Animate On Scroll) JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+    });
+  </script>
+  <!-- Script de Magia (Cursor y Chispas) -->
+  <script src="../js/magic.js"></script>
+</body>
+</html>
